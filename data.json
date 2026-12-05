@@ -1,0 +1,3021 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T21:34:06Z",
+  "settings": {
+    "title": "RUSH 60",
+    "goalLevel": 60
+  },
+  "repo": {
+    "owner": "Sadok386",
+    "name": "wow-forever-race",
+    "branch": "main",
+    "workflow": "tracker.yml",
+    "apiBase": "https://api.github.com"
+  },
+  "status": {
+    "code": "ok",
+    "message": null,
+    "warnings": []
+  },
+  "xpTable": [
+    400,
+    900,
+    1400,
+    2100,
+    2800,
+    3600,
+    4500,
+    5400,
+    6500,
+    7600,
+    8800,
+    10100,
+    11400,
+    12900,
+    14400,
+    16000,
+    17700,
+    19400,
+    21300,
+    23200,
+    25200,
+    27300,
+    29400,
+    31700,
+    34000,
+    36400,
+    38900,
+    41400,
+    44300,
+    47400,
+    50800,
+    54500,
+    58600,
+    62800,
+    67100,
+    71600,
+    76100,
+    80800,
+    85700,
+    90700,
+    95800,
+    101000,
+    106300,
+    111800,
+    117500,
+    123200,
+    129100,
+    135100,
+    141200,
+    147500,
+    153900,
+    160400,
+    167100,
+    173900,
+    180800,
+    187900,
+    195000,
+    202300,
+    209800
+  ],
+  "players": [
+    {
+      "id": "eu:homme-soumis",
+      "region": "eu",
+      "slug": "homme-soumis",
+      "name": "Homme",
+      "surname": "Soumis",
+      "label": "Sadok",
+      "addedAt": "2026-11-11T01:45:03Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 25556918,
+      "level": 53,
+      "xp": 8655,
+      "changedAt": "2026-12-05T21:34:06Z",
+      "levelAt": "2026-12-05T21:34:06Z",
+      "goalAt": null,
+      "class": {
+        "id": 11,
+        "name": "Druide"
+      },
+      "race": {
+        "id": 4,
+        "name": "Elfe de la nuit"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": {
+        "name": "Baby Oil Boys",
+        "slug": "baby-oil-boys"
+      },
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T20:16:56Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/182/25556918-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/182/25556918-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 7720,
+          "name": "Chapeau de Whitemane",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133101.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 12024,
+          "name": "Talisman de vanadium de canalisation",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 11916,
+          "name": "Culasse de Shizzle",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 275046,
+          "name": "Drapé de suzerain du Crépuscule",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133774.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 17775,
+          "name": "Robe de sagacité",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132690.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 270334,
+          "name": "Chemise tachée de sueur",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 275042,
+          "name": "Tabard du donjon de Fort-Lointain",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 14663,
+          "name": "Manchettes de vigilant",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132602.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 18083,
+          "name": "Poignes de Jumanza",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 281261,
+          "name": "Corde parsemée de cristaux",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 9474,
+          "name": "Kilt porte-guigne",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134585.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 14447,
+          "name": "Bottes de bien-né",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 270081,
+          "name": "Anneau purifié",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 273031,
+          "name": "Sceau de répare-runes",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133370.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 17774,
+          "name": "Marque de l'Elu",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270226,
+          "name": "Banane d’or",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 17743,
+          "name": "Bâtonnet de résurgence",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 263411,
+          "name": "Idole des flots changeants",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Engineering",
+          "skill": 180,
+          "max": 225
+        },
+        {
+          "name": "Herbalism",
+          "skill": 134,
+          "max": 150
+        },
+        {
+          "name": "Cooking",
+          "skill": 225,
+          "max": 300
+        },
+        {
+          "name": "Fishing",
+          "skill": 55,
+          "max": 150
+        },
+        {
+          "name": "First Aid",
+          "skill": 39,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 3089,
+        "power": 3694,
+        "powerType": "Mana",
+        "strength": 61,
+        "agility": 63,
+        "stamina": 147,
+        "intellect": 190,
+        "spirit": 155,
+        "armor": 861
+      },
+      "talents": [
+        {
+          "name": "Combat farouche",
+          "points": 23
+        },
+        {
+          "name": "Restauration",
+          "points": 18
+        },
+        {
+          "name": "Equilibre",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "eu:tiziano-donquixote",
+      "region": "eu",
+      "slug": "tiziano-donquixote",
+      "name": "Tiziano",
+      "surname": "Donquixote",
+      "label": "Yassine.G",
+      "addedAt": "2026-11-11T02:39:02Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 6267469,
+      "level": 60,
+      "xp": 0,
+      "changedAt": "2026-12-04T23:46:15Z",
+      "levelAt": "2026-12-04T23:46:15Z",
+      "goalAt": "2026-12-04T23:46:15Z",
+      "class": {
+        "id": 1,
+        "name": "Guerrier"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": {
+        "name": "HALF BRAIN SQUAD",
+        "slug": "half-brain-squad"
+      },
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T18:20:44Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/77/6267469-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/77/6267469-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 20521,
+          "name": "Visière de fureur",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 15411,
+          "name": "Marque de Fordring",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 20517,
+          "name": "Epaulières d'acier-rasoir",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 14270,
+          "name": "Cape de Gaïa du tigre",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132655.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 9473,
+          "name": "Peau porte-guigne",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132720.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 2575,
+          "name": "Chemise rouge en lin",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 275042,
+          "name": "Tabard du donjon de Fort-Lointain",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 17714,
+          "name": "Brassards de la princesse de pierre",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
+          "enchant": "Enchanté : Endurance +5"
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 15063,
+          "name": "Gantelets diablosaures",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 16736,
+          "name": "Ceinture de vaillance",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 15062,
+          "name": "Jambières diablosaures",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 12021,
+          "name": "Bottillons renforcés",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 280015,
+          "name": "Anneau de réceptacle à venin",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133383.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 270276,
+          "name": "Icône vilebranche purifiée",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270275,
+          "name": "Médaillon vilebranche purifié",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 275729,
+          "name": "Lame d’hélice rouillée",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135355.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 274643,
+          "name": "Hachette taille-boyaux",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "AMMO",
+          "slotName": "Munitions",
+          "itemId": 3464,
+          "name": "Flèche à plumes",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 81,
+          "max": 150
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 44,
+          "max": 75
+        },
+        {
+          "name": "Cooking",
+          "skill": 10,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 4724,
+        "power": 100,
+        "powerType": "Rage",
+        "strength": 212,
+        "agility": 108,
+        "stamina": 221,
+        "intellect": 35,
+        "spirit": 97,
+        "armor": 2368
+      },
+      "talents": [
+        {
+          "name": "Armes",
+          "points": 35
+        },
+        {
+          "name": "Fureur",
+          "points": 16
+        }
+      ]
+    },
+    {
+      "id": "eu:allmight-allmight",
+      "region": "eu",
+      "slug": "allmight-allmight",
+      "name": "Allmight",
+      "surname": "Allmight",
+      "label": "ALLMIGHT",
+      "addedAt": "2026-11-11T02:41:37Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 12991069,
+      "level": 52,
+      "xp": 93403,
+      "changedAt": "2026-12-05T21:34:06Z",
+      "levelAt": "2026-12-05T04:45:13Z",
+      "goalAt": null,
+      "class": {
+        "id": 3,
+        "name": "Chasseur"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T20:32:35Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/93/12991069-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6940/93/12991069-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 274644,
+          "name": "Coiffure immortelle",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 5029,
+          "name": "Talisman du seigneur naga",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 271811,
+          "name": "Spallières claquantes en carapace",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135060.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 4114,
+          "name": "Cape de sombreflux",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133758.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 19128,
+          "name": "Haubergeon calciné",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132635.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 2575,
+          "name": "Chemise rouge en lin",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 17714,
+          "name": "Brassards de la princesse de pierre",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 270072,
+          "name": "Gants d’assassin d’Alterac",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
+          "enchant": "Enchanté : Endurance +1 et armure +8"
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 19125,
+          "name": "Ceinturon de mailles calcinées",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 15637,
+          "name": "Jambières formidables du tigre",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 9630,
+          "name": "Bottes artisanales de Pratt",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 11972,
+          "name": "Anneau de carnélian de brigandage",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 270226,
+          "name": "Banane d’or",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 17774,
+          "name": "Marque de l'Elu",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 8199,
+          "name": "Trancheuse de guerre de la bête",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135327.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 17753,
+          "name": "Visée des Gardiens verdoyants",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135491.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "AMMO",
+          "slotName": "Munitions",
+          "itemId": 11285,
+          "name": "Flèche barbelée",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 297,
+          "max": 300
+        },
+        {
+          "name": "Engineering",
+          "skill": 265,
+          "max": 300
+        },
+        {
+          "name": "Cooking",
+          "skill": 2,
+          "max": 75
+        },
+        {
+          "name": "First Aid",
+          "skill": 291,
+          "max": 300
+        }
+      ],
+      "stats": {
+        "health": 3608,
+        "power": 2370,
+        "powerType": "Mana",
+        "strength": 72,
+        "agility": 203,
+        "stamina": 185,
+        "intellect": 78,
+        "spirit": 67,
+        "armor": 1837
+      },
+      "talents": [
+        {
+          "name": "Maîtrise des bêtes",
+          "points": 31
+        },
+        {
+          "name": "Précision",
+          "points": 12
+        }
+      ]
+    },
+    {
+      "id": "eu:le-roux",
+      "region": "eu",
+      "slug": "le-roux",
+      "name": "Le",
+      "surname": "Roux",
+      "label": "mehdi",
+      "addedAt": "2026-11-11T02:42:24Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 15568250,
+      "level": 50,
+      "xp": 22493,
+      "changedAt": "2026-12-05T21:34:06Z",
+      "levelAt": "2026-12-05T21:34:06Z",
+      "goalAt": null,
+      "class": {
+        "id": 4,
+        "name": "Voleur"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T18:22:52Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6948/122/15568250-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6948/122/15568250-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 9479,
+          "name": "Etreinte du lycan",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132266.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 12032,
+          "name": "Pendentif d'onyx de force",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133293.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 279879,
+          "name": "Épaulettes gravées de runes",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 281319,
+          "name": "Cape de guerre de golem",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 19127,
+          "name": "Tunique carbonisée en cuir",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 2575,
+          "name": "Chemise rouge en lin",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 270102,
+          "name": "Redirigeurs de projectile",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 9631,
+          "name": "Gants artisanaux de Pratt",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 17778,
+          "name": "Ceinturon d'armoise",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 274962,
+          "name": "Godillots en peau de crocilisque",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134593.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 279840,
+          "name": "Souliers de rénovation",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 9642,
+          "name": "Anneau de la grande tortue",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133352.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 286556,
+          "name": "Vents de Tanaris",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/796638.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 9478,
+          "name": "Refendeuse",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "OFF_HAND",
+          "slotName": "Main gauche",
+          "itemId": 17705,
+          "name": "Lame de Thrash",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 274643,
+          "name": "Hachette taille-boyaux",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 2738,
+        "power": 100,
+        "powerType": "Énergie",
+        "strength": 115,
+        "agility": 179,
+        "stamina": 130,
+        "intellect": 52,
+        "spirit": 59,
+        "armor": 1383
+      },
+      "talents": [
+        {
+          "name": "Combat",
+          "points": 35
+        },
+        {
+          "name": "Assassinat",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "eu:grougalo-ragran",
+      "region": "eu",
+      "slug": "grougalo-ragran",
+      "name": "Grougalo",
+      "surname": "Ragran",
+      "label": "Yacine",
+      "addedAt": "2026-11-11T02:48:56Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 7036010,
+      "level": 50,
+      "xp": 119737,
+      "changedAt": "2026-12-05T13:49:35Z",
+      "levelAt": "2026-12-04T23:46:15Z",
+      "goalAt": null,
+      "class": {
+        "id": 8,
+        "name": "Mage"
+      },
+      "race": {
+        "id": 95,
+        "name": "Éolide de l’Ordre suprême"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T05:09:36Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/106/7036010-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6940/106/7036010-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 10033,
+          "name": "Bandeau rouge en tisse-mage",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133694.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 7673,
+          "name": "Collier d'amélioration de Talvash",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133289.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 17732,
+          "name": "Mantelet de Grippe-charogne",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 274613,
+          "name": "Cape de prêtresse",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 10021,
+          "name": "Gilet en tisse-rêve",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132683.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 271655,
+          "name": "Chemise d’apprenti de Thendal",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 11469,
+          "name": "Brassards de bandelettes sanglantes",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 10019,
+          "name": "Gants en tisse-rêve",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132952.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 10066,
+          "name": "Echarpe tissée de crépuscule d’ancienneté",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 279878,
+          "name": "Sarouel d’apprenti sorcier",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134590.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 10058,
+          "name": "Sandales tissées de crépuscule d’ancienneté",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132543.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 270081,
+          "name": "Anneau purifié",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 17768,
+          "name": "Anneau Woodseed",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 270276,
+          "name": "Icône vilebranche purifiée",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270275,
+          "name": "Médaillon vilebranche purifié",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 18082,
+          "name": "Canne de Zum'rah",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135147.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 17745,
+          "name": "Fusil nuisible",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Skinning",
+          "skill": 208,
+          "max": 300
+        },
+        {
+          "name": "Mining",
+          "skill": 225,
+          "max": 300
+        },
+        {
+          "name": "Cooking",
+          "skill": 5,
+          "max": 75
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75
+        },
+        {
+          "name": "First Aid",
+          "skill": 1,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 1620,
+        "power": 4728,
+        "powerType": "Mana",
+        "strength": 25,
+        "agility": 36,
+        "stamina": 63,
+        "intellect": 264,
+        "spirit": 149,
+        "armor": 475
+      },
+      "talents": [
+        {
+          "name": "Arcane",
+          "points": 31
+        },
+        {
+          "name": "Feu",
+          "points": 8
+        },
+        {
+          "name": "Givre",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "eu:rockss-di",
+      "region": "eu",
+      "slug": "rockss-di",
+      "name": "Rockss",
+      "surname": "Di",
+      "label": "Nassim",
+      "addedAt": "2026-11-11T11:50:06Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 28097578,
+      "level": 46,
+      "xp": 32984,
+      "changedAt": "2026-12-05T21:34:06Z",
+      "levelAt": "2026-12-05T21:34:06Z",
+      "goalAt": null,
+      "class": {
+        "id": 11,
+        "name": "Druide"
+      },
+      "race": {
+        "id": 95,
+        "name": "Éolide de l’Ordre suprême"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T20:27:46Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6856/42/28097578-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6856/42/28097578-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 7441,
+          "name": "Coiffe de sentinelle du singe",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 10824,
+          "name": "Talisman de luisambre",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 9863,
+          "name": "Protège-épaules d'archer de brigandage",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 281319,
+          "name": "Cape de guerre de golem",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 10827,
+          "name": "Tunique de géomètre",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132720.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 271668,
+          "name": "Chemise de survivaliste de Thendal",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 275042,
+          "name": "Tabard du donjon de Fort-Lointain",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 270080,
+          "name": "Bracières arathies",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 14594,
+          "name": "Gants oeil-de-faucon",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 279854,
+          "name": "Ceinture d’initiation du Crépuscule",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 270057,
+          "name": "Pantalon d’agent de Stromgarde",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 277226,
+          "name": "Chaussures décousues",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132540.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 270050,
+          "name": "Anneau de rage",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 274648,
+          "name": "La rose des sables",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134128.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 274641,
+          "name": "Dernier souffle de Theka",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134457.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 9477,
+          "name": "Massacreur du chef",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 263411,
+          "name": "Idole des flots changeants",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 1,
+          "max": 75
+        },
+        {
+          "name": "Skinning",
+          "skill": 75,
+          "max": 75
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 2054,
+        "power": 2029,
+        "powerType": "Mana",
+        "strength": 86,
+        "agility": 114,
+        "stamina": 96,
+        "intellect": 88,
+        "spirit": 114,
+        "armor": 955
+      },
+      "talents": [
+        {
+          "name": "Combat farouche",
+          "points": 29
+        },
+        {
+          "name": "Restauration",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "id": "eu:osa-lovely",
+      "region": "eu",
+      "slug": "osa-lovely",
+      "name": "Osa",
+      "surname": "Lovely",
+      "label": "lucas",
+      "addedAt": "2026-11-11T12:21:17Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 7479898,
+      "level": 46,
+      "xp": 40665,
+      "changedAt": "2026-11-29T16:10:28Z",
+      "levelAt": "2026-11-29T16:10:28Z",
+      "goalAt": null,
+      "class": {
+        "id": 4,
+        "name": "Voleur"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "FEMALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": {
+        "name": "Bounty Hunter",
+        "slug": "bounty-hunter"
+      },
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-11-29T17:48:38Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/90/7479898-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/90/7479898-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 9859,
+          "name": "Coiffe d'archer d’agilité",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 10824,
+          "name": "Talisman de luisambre",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 279879,
+          "name": "Épaulettes gravées de runes",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 274612,
+          "name": "Linceul détrempé",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 4119,
+          "name": "Tunique de chasseur de raptors",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 2575,
+          "name": "Chemise rouge en lin",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135029.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 270102,
+          "name": "Redirigeurs de projectile",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 270089,
+          "name": "Gants d’agent de Forgefer",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 279854,
+          "name": "Ceinture d’initiation du Crépuscule",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 9624,
+          "name": "Chausses du coureur",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+          "enchant": "Enchanté : Puissance des sorts +24 et Armure +4"
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 4109,
+          "name": "Bottes d'Excelsior",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 1491,
+          "name": "Anneau de précision",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133356.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 280766,
+          "name": "Sacoche de potions",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 11122,
+          "name": "Carotte et bâton",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 9478,
+          "name": "Refendeuse",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
+          "enchant": "Poison affaiblissant"
+        },
+        {
+          "slot": "OFF_HAND",
+          "slotName": "Main gauche",
+          "itemId": 275007,
+          "name": "Cogneur de Mugg",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
+          "enchant": "Poison affaiblissant"
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 273029,
+          "name": "Arme d’épaule mire-de-golem",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134536.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "AMMO",
+          "slotName": "Munitions",
+          "itemId": 3033,
+          "name": "Balle dure",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 53,
+          "max": 150
+        },
+        {
+          "name": "Skinning",
+          "skill": 79,
+          "max": 150
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75
+        },
+        {
+          "name": "First Aid",
+          "skill": 1,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 1906,
+        "power": 100,
+        "powerType": "Énergie",
+        "strength": 88,
+        "agility": 216,
+        "stamina": 117,
+        "intellect": 30,
+        "spirit": 67,
+        "armor": 1162
+      },
+      "talents": [
+        {
+          "name": "Combat",
+          "points": 35
+        },
+        {
+          "name": "Assassinat",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "eu:abdissnchz-viegoo",
+      "region": "eu",
+      "slug": "abdissnchz-viegoo",
+      "name": "Abdissnchz",
+      "surname": "Viegoo",
+      "label": "abdis",
+      "addedAt": "2026-11-11T14:47:56Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 8096433,
+      "level": 55,
+      "xp": 124619,
+      "changedAt": "2026-12-05T13:49:35Z",
+      "levelAt": "2026-12-05T04:45:13Z",
+      "goalAt": null,
+      "class": {
+        "id": 4,
+        "name": "Voleur"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T13:03:20Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6842/177/8096433-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6842/177/8096433-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 19984,
+          "name": "Masque d'ébène",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 7731,
+          "name": "Talisman de Ghostshard",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133293.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 276741,
+          "name": "Protège-épaules de massacreur défias",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 19982,
+          "name": "Drapé de chauve-souris du crépuscule",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 19127,
+          "name": "Tunique carbonisée en cuir",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 272186,
+          "name": "Crispins luxuriants",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 15372,
+          "name": "Gants de chevaucheur de loup du tigre",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
+          "enchant": "Enchanté : Dépeçage +5"
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 17778,
+          "name": "Ceinturon d'armoise",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 270115,
+          "name": "Jambières de liberté et de chagrin",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 20255,
+          "name": "Bottes de marche silencieuse",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132562.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 277210,
+          "name": "Chevalière de Bois-du-Bûcher",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 1490,
+          "name": "Talisman de gardien",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270275,
+          "name": "Médaillon vilebranche purifié",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 10797,
+          "name": "Souffle-feu",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135279.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "OFF_HAND",
+          "slotName": "Main gauche",
+          "itemId": 17705,
+          "name": "Lame de Thrash",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 287069,
+          "name": "Dépeceur de yétis",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135425.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 105,
+          "max": 150
+        },
+        {
+          "name": "Skinning",
+          "skill": 300,
+          "max": 300
+        },
+        {
+          "name": "Cooking",
+          "skill": 90,
+          "max": 150
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75
+        },
+        {
+          "name": "First Aid",
+          "skill": 275,
+          "max": 300
+        }
+      ],
+      "stats": {
+        "health": 3403,
+        "power": 100,
+        "powerType": "Énergie",
+        "strength": 82,
+        "agility": 227,
+        "stamina": 160,
+        "intellect": 42,
+        "spirit": 50,
+        "armor": 1305
+      },
+      "talents": [
+        {
+          "name": "Combat",
+          "points": 40
+        },
+        {
+          "name": "Assassinat",
+          "points": 5
+        },
+        {
+          "name": "Finesse",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "eu:gøybob-shalømpants",
+      "region": "eu",
+      "slug": "gøybob-shalømpants",
+      "name": "Gøybob",
+      "surname": "Shalømpants",
+      "label": "Zof",
+      "addedAt": "2026-11-11T15:09:12Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 19372322,
+      "level": 48,
+      "xp": 16336,
+      "changedAt": "2026-12-05T04:45:13Z",
+      "levelAt": "2026-12-04T23:46:15Z",
+      "goalAt": null,
+      "class": {
+        "id": 3,
+        "name": "Chasseur"
+      },
+      "race": {
+        "id": 3,
+        "name": "Nain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T18:49:40Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/34/19372322-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6940/34/19372322-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 8176,
+          "name": "Bandeau de la nuit",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 273049,
+          "name": "Pendentif à facettes d’archimagistère",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/466975.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 252566,
+          "name": "Épaulières de traqueur en mailles",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 274612,
+          "name": "Linceul détrempé",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 279881,
+          "name": "Cotte de mailles de l’explorateur intrépide",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132624.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 148,
+          "name": "Chemise robuste de trappeur",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 275042,
+          "name": "Tabard du donjon de Fort-Lointain",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 270091,
+          "name": "Crispins de loup de mer usés",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 252526,
+          "name": "Gants de traqueur en cuir",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132974.jpg",
+          "enchant": "Enchanté : Agilité +7"
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 252521,
+          "name": "Ceinture de traqueur en cuir",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 9624,
+          "name": "Chausses du coureur",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 252562,
+          "name": "Bottes de traqueur en mailles",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/457758.jpg",
+          "enchant": "Enchanté : Agilité +4"
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 2933,
+          "name": "Sceau de Wrynn",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 11970,
+          "name": "Anneau de spinel d’agilité",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133353.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 280766,
+          "name": "Sacoche de potions",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 275001,
+          "name": "Tranche-gorge ensanglanté",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 9412,
+          "name": "Crache-flammes de Galgann",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "AMMO",
+          "slotName": "Munitions",
+          "itemId": 11284,
+          "name": "Balles de précision",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132383.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 211,
+          "max": 300
+        },
+        {
+          "name": "Skinning",
+          "skill": 292,
+          "max": 300
+        },
+        {
+          "name": "Cooking",
+          "skill": 127,
+          "max": 150
+        },
+        {
+          "name": "Fishing",
+          "skill": 60,
+          "max": 150
+        },
+        {
+          "name": "First Aid",
+          "skill": 225,
+          "max": 300
+        }
+      ],
+      "stats": {
+        "health": 3150,
+        "power": 2385,
+        "powerType": "Mana",
+        "strength": 54,
+        "agility": 217,
+        "stamina": 165,
+        "intellect": 87,
+        "spirit": 100,
+        "armor": 1509
+      },
+      "talents": [
+        {
+          "name": "Maîtrise des bêtes",
+          "points": 31
+        },
+        {
+          "name": "Précision",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "id": "eu:nohumain-mm",
+      "region": "eu",
+      "slug": "nohumain-mm",
+      "name": "Nohumain",
+      "surname": "Mm",
+      "label": "Nohumain",
+      "addedAt": "2026-11-11T15:13:59Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 13357411,
+      "level": 50,
+      "xp": 126903,
+      "changedAt": "2026-12-05T21:34:06Z",
+      "levelAt": "2026-12-04T23:46:15Z",
+      "goalAt": null,
+      "class": {
+        "id": 2,
+        "name": "Paladin"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T18:08:46Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6946/99/13357411-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6946/99/13357411-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 17734,
+          "name": "Heaume de la montagne",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133122.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 10824,
+          "name": "Talisman de luisambre",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 17779,
+          "name": "Espauliers du colosse de pierre",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 17739,
+          "name": "Drapé de gardien du bosquet",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133769.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 274651,
+          "name": "Plaques de zélote",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132746.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 45,
+          "name": "Chemise d'écuyer",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135005.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 272694,
+          "name": "Tabard de soldat",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134472.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 13076,
+          "name": "Brassards de tueur de géant",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 9640,
+          "name": "Poignes de fer de puissance",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 14918,
+          "name": "Ceinture de jade de chevalerie",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132506.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 19124,
+          "name": "Jambières de plaques mâchefer",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 8141,
+          "name": "Jambières chromites",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 274642,
+          "name": "Anneau du rituel de sang",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 281320,
+          "name": "Anneau gravé de runes",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 18706,
+          "name": "Maître de l'arène",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133608.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270226,
+          "name": "Banane d’or",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 17766,
+          "name": "Sceptre de la princesse Theradras",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Skinning",
+          "skill": 3,
+          "max": 75
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75
+        }
+      ],
+      "stats": {
+        "health": 3506,
+        "power": 1937,
+        "powerType": "Mana",
+        "strength": 133,
+        "agility": 61,
+        "stamina": 188,
+        "intellect": 64,
+        "spirit": 80,
+        "armor": 3212
+      },
+      "talents": [
+        {
+          "name": "Vindicte",
+          "points": 31
+        },
+        {
+          "name": "Protection",
+          "points": 9
+        },
+        {
+          "name": "Sacré",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "eu:mathilde-pano",
+      "region": "eu",
+      "slug": "mathilde-pano",
+      "name": "Mathilde",
+      "surname": "Pano",
+      "label": "Didou",
+      "addedAt": "2026-11-12T18:45:49Z",
+      "state": "ok",
+      "source": "profile",
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": "2026-12-05T21:34:06Z",
+      "characterId": 10697349,
+      "level": 60,
+      "xp": 0,
+      "changedAt": "2026-12-04T04:57:09Z",
+      "levelAt": "2026-12-04T04:57:09Z",
+      "goalAt": "2026-12-04T04:57:09Z",
+      "class": {
+        "id": 3,
+        "name": "Chasseur"
+      },
+      "race": {
+        "id": 1,
+        "name": "Humain"
+      },
+      "gender": "MALE",
+      "faction": "ALLIANCE",
+      "ruleset": {
+        "id": 1,
+        "name": "JcJ"
+      },
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": 0,
+      "lastLoginAt": "2026-12-05T21:09:36Z",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6938/133/10697349-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6938/133/10697349-main-raw.png",
+      "gear": [
+        {
+          "slot": "HEAD",
+          "slotName": "Tête",
+          "itemId": 11913,
+          "name": "Casque de Clayridge",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133158.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "NECK",
+          "slotName": "Cou",
+          "itemId": 17772,
+          "name": "Pendentif Ombréclat zélé",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133293.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "SHOULDER",
+          "slotName": "Epaules",
+          "itemId": 18742,
+          "name": "Garde-épaules de la milice de Stratholme",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135045.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "BACK",
+          "slotName": "Dos",
+          "itemId": 14270,
+          "name": "Cape de Gaïa de puissance",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132655.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "CHEST",
+          "slotName": "Torse",
+          "itemId": 15787,
+          "name": "Haubert du saule",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132638.jpg",
+          "enchant": "Enchanté : Endurance +1 et armure +8"
+        },
+        {
+          "slot": "SHIRT",
+          "slotName": "Chemise",
+          "itemId": 270334,
+          "name": "Chemise tachée de sueur",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135009.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TABARD",
+          "slotName": "Tabard",
+          "itemId": 275042,
+          "name": "Tabard du donjon de Fort-Lointain",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "WRIST",
+          "slotName": "Poignets",
+          "itemId": 272186,
+          "name": "Crispins luxuriants",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "HANDS",
+          "slotName": "Mains",
+          "itemId": 15063,
+          "name": "Gantelets diablosaures",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "WAIST",
+          "slotName": "Taille",
+          "itemId": 21312,
+          "name": "Ceinture du protecteur",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "LEGS",
+          "slotName": "Jambes",
+          "itemId": 15062,
+          "name": "Jambières diablosaures",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+          "enchant": "Enchanté : Endurance +4 et Armure +32"
+        },
+        {
+          "slot": "FEET",
+          "slotName": "Pieds",
+          "itemId": 13402,
+          "name": "Galoshe de Timmy",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+          "enchant": "Enchanté : Endurance +1 et armure +8"
+        },
+        {
+          "slot": "FINGER_1",
+          "slotName": "1er anneau",
+          "itemId": 9533,
+          "name": "Anneau de la fraternité des maçons",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "FINGER_2",
+          "slotName": "2e anneau",
+          "itemId": 273800,
+          "name": "Anneau de Thomas",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_1",
+          "slotName": "1er bijou",
+          "itemId": 19991,
+          "name": "Oeil de diablosaure",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "TRINKET_2",
+          "slotName": "2e bijou",
+          "itemId": 270275,
+          "name": "Médaillon vilebranche purifié",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "MAIN_HAND",
+          "slotName": "Main droite",
+          "itemId": 11907,
+          "name": "Tranche-bêtes",
+          "quality": "UNCOMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132401.jpg",
+          "enchant": null
+        },
+        {
+          "slot": "RANGED",
+          "slotName": "À distance",
+          "itemId": 17753,
+          "name": "Visée des Gardiens verdoyants",
+          "quality": "RARE",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135491.jpg",
+          "enchant": "Enchanté : Lunette (+1 point de dégâts)"
+        },
+        {
+          "slot": "AMMO",
+          "slotName": "Munitions",
+          "itemId": 11285,
+          "name": "Flèche barbelée",
+          "quality": "COMMON",
+          "ilvl": null,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+          "enchant": null
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 300,
+          "max": 300
+        },
+        {
+          "name": "Skinning",
+          "skill": 300,
+          "max": 300
+        },
+        {
+          "name": "Cooking",
+          "skill": 3,
+          "max": 75
+        },
+        {
+          "name": "First Aid",
+          "skill": 210,
+          "max": 225
+        }
+      ],
+      "stats": {
+        "health": 3752,
+        "power": 2700,
+        "powerType": "Mana",
+        "strength": 55,
+        "agility": 219,
+        "stamina": 171,
+        "intellect": 84,
+        "spirit": 103,
+        "armor": 2072
+      },
+      "talents": [
+        {
+          "name": "Maîtrise des bêtes",
+          "points": 41
+        },
+        {
+          "name": "Précision",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "eu:luna-luxe",
+      "region": "eu",
+      "slug": "luna-luxe",
+      "name": "Luna",
+      "surname": "Luxe",
+      "label": "lucas",
+      "addedAt": "2026-11-13T12:34:24Z",
+      "state": "pending",
+      "source": null,
+      "checkedAt": "2026-12-05T21:34:06Z",
+      "seenAt": null,
+      "characterId": null,
+      "level": null,
+      "xp": null,
+      "changedAt": null,
+      "levelAt": null,
+      "goalAt": null,
+      "class": null,
+      "race": null,
+      "gender": null,
+      "faction": null,
+      "ruleset": null,
+      "guild": null,
+      "ilvl": null,
+      "achievementPoints": null,
+      "lastLoginAt": null,
+      "avatar": null,
+      "render": null,
+      "gear": null,
+      "professions": null,
+      "stats": null,
+      "talents": null
+    }
+  ]
+}
